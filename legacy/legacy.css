@@ -1,0 +1,9 @@
+html, body { font-family: -apple-system, Helvetica, sans-serif; -webkit-text-size-adjust: 100%; }
+#top { background: #19253d; color: white; }
+#exit { display: none; }
+.hero img { width: 96px; height: 96px; }
+.hero { border: 0; }
+#menuItems .menuButton { width: 30%; height: auto; min-height: 64px; margin: 4px; background: #eff5ff; color: #172f57; }
+#menuItems .menuButton.hidden { display: none; }
+#menu.active, .page.active { overflow: auto; -webkit-overflow-scrolling: touch; }
+#tttBoard .cell { color: #2459b3; }
