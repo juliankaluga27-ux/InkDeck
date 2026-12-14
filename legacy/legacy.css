@@ -7,3 +7,7 @@ html, body { font-family: -apple-system, Helvetica, sans-serif; -webkit-text-siz
 #menuItems .menuButton.hidden { display: none; }
 #menu.active, .page.active { overflow: auto; -webkit-overflow-scrolling: touch; }
 #tttBoard .cell { color: #2459b3; }
+#legacyArcade { text-align: center; }
+#legacyCanvas { display: block; width: auto; height: 66vh; max-width: 90%; max-height: 520px; margin: 10px auto; background: #101e34; -webkit-user-select: none; }
+#legacyArcade .bar { position: static; }
+#legacyStart { min-height: 44px; margin-bottom: 5px; }
